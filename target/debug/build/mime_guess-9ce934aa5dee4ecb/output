@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=E:\Programs\Rust-bhi-shuru-kar-liya-ab-to-bhai\mongoDb-in-Rust\target\debug\build\mime_guess-9ce934aa5dee4ecb\out\mime_types_generated.rs

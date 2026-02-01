@@ -1,0 +1,14 @@
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/serde-63f5b7f646a377e6.d: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/build/serde-f2a4df8cc476c0f2/out/private.rs
+
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/libserde-63f5b7f646a377e6.rlib: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/build/serde-f2a4df8cc476c0f2/out/private.rs
+
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/libserde-63f5b7f646a377e6.rmeta: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/build/serde-f2a4df8cc476c0f2/out/private.rs
+
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/build/serde-f2a4df8cc476c0f2/out/private.rs:
+
+# env-dep:OUT_DIR=/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/build/serde-f2a4df8cc476c0f2/out

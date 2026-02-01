@@ -1,0 +1,11 @@
+E:\Programs\Rust-bhi-shuru-kar-liya-ab-to-bhai\mongoDb-in-Rust\target\debug\deps\os_info-ca3ab0b21517d296.d: C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+E:\Programs\Rust-bhi-shuru-kar-liya-ab-to-bhai\mongoDb-in-Rust\target\debug\deps\libos_info-ca3ab0b21517d296.rmeta: C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs:

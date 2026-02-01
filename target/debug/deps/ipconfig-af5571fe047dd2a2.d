@@ -1,0 +1,10 @@
+E:\Programs\Rust-bhi-shuru-kar-liya-ab-to-bhai\mongoDb-in-Rust\target\debug\deps\ipconfig-af5571fe047dd2a2.d: C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\lib.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\adapter.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\mod.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\win64.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\computer.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\error.rs
+
+E:\Programs\Rust-bhi-shuru-kar-liya-ab-to-bhai\mongoDb-in-Rust\target\debug\deps\libipconfig-af5571fe047dd2a2.rmeta: C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\lib.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\adapter.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\mod.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\win64.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\computer.rs C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\error.rs
+
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\lib.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\adapter.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\mod.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\bindings\win64.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\computer.rs:
+C:\Users\Shashwat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.2.2\src\error.rs:

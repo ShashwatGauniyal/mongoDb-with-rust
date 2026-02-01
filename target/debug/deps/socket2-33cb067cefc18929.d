@@ -1,0 +1,11 @@
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/socket2-33cb067cefc18929.d: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sockaddr.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/socket.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/utils.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sys/unix.rs
+
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/libsocket2-33cb067cefc18929.rlib: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sockaddr.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/socket.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/utils.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sys/unix.rs
+
+/mnt/e/Programs/Rust-bhi-shuru-kar-liya-ab-to-bhai/mongoDb-in-Rust/target/debug/deps/libsocket2-33cb067cefc18929.rmeta: /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/lib.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sockaddr.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/socket.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/utils.rs /home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sys/unix.rs
+
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/lib.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sockaddr.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/socket.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/utils.rs:
+/home/shashwat/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/socket2-0.3.19/src/sys/unix.rs:
